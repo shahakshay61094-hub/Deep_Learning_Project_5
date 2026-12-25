@@ -1,0 +1,1 @@
+Updated visual theme for plot assets and notebook-embedded figures; refreshed README documentation. Existing model tasks, code logic, reported results and executed notebook outputs were preserved. Dataset CSV is not included in the source archive and is required to rerun training.
